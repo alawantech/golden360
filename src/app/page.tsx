@@ -2,16 +2,9 @@ export default function Home() {
   return (
     <div className="flex flex-col flex-1 items-center justify-center min-h-screen bg-gradient-to-br from-gray-900 via-black to-gray-900 font-sans">
       <main className="flex flex-1 w-full max-w-4xl flex-col items-center justify-center px-8 text-center">
-        {/* Logo / Brand Name */}
-        <div className="mb-8">
-          <span className="text-6xl md:text-8xl font-bold tracking-tighter bg-gradient-to-r from-yellow-400 via-amber-500 to-yellow-600 bg-clip-text text-transparent">
-            360
-          </span>
-        </div>
-
         {/* Company Name */}
-        <h1 className="text-3xl md:text-5xl font-light tracking-widest text-white mb-4 uppercase">
-          Golden Ultimate Solutions
+        <h1 className="text-4xl md:text-6xl font-light tracking-widest text-white mb-4 uppercase">
+          Golden <span className="font-bold bg-gradient-to-r from-yellow-400 via-amber-500 to-yellow-600 bg-clip-text text-transparent">360</span> Ultimate Solutions
         </h1>
 
         {/* Divider */}
